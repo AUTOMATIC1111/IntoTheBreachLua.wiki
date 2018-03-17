@@ -1,4 +1,4 @@
-The repair skill is called `Skill_Repair`, and you can override its functions just liek any other function:
+The repair skill is called `Skill_Repair`, and you can override its functions just like any other function:
 
 ```lua
 function Skill_Repair:GetSkillEffect(p1,p2)
@@ -6,7 +6,7 @@ function Skill_Repair:GetSkillEffect(p1,p2)
 end
 ```
 
-You can store old implementation in a local variable. The code belows overrides repai skill, but does nothing but call the original implementaion:
+You can store old implementation in a local variable. The code below overrides repair skill, but does nothing but call the original implementation:
 ```lua
 oldGetSkillEffect = Skill_Repair.GetSkillEffect
 function Skill_Repair:GetSkillEffect(p1,p2)
