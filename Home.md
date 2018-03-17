@@ -1,1 +1,1 @@
-Welcome to the IntoTheBreachLua wiki!
+[Overriding repair skill for pilot skill for a pilot](https://github.com/AUTOMATIC1111/IntoTheBreachLua/wiki/Overriding-repair-skill-for-pilot)
