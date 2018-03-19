@@ -7,13 +7,12 @@ Here is the entire source code the mod:
 local function init(self)
 	local itworks=sdl.surface(self.resourcePath.."itworks.png")
 	local repairIcon=sdl.surface(self.resourcePath.."repair.png")
-	function frameHook(screen)
+	
+	AUTO_HOOK_Draw_It_Works = sdl.drawHook(function(screen)
 		if repairIcon:wasDrawn() then
 			screen:blit(itworks,nil,64,430)
 		end
-	end
-
-	drawHookPilots = sdl.drawHook(frameHook)
+	end)
 end
 
 local function load(self,options,version)
