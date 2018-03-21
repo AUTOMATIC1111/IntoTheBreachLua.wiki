@@ -1,6 +1,6 @@
 This is a small script that can simplify loading custom sprites for your squad with mod loader.
 
-Code for sprite loader: https://github.com/AUTOMATIC1111/IntoTheBreachLua/wiki/squad_sprite_loader.lua
+Code for sprite loader: https://github.com/AUTOMATIC1111/IntoTheBreachLua/wiki/squad_sprite_loader.lua (put the file into your mod's `scripts` directory)
 
 Example usage is: (in code below, self refers to the mod loader's mod object - put it into your init function - `function init(self) ... end`)
 
