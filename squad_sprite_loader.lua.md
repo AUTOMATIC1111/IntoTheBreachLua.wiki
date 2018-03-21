@@ -15,7 +15,7 @@ return function(mod,table)
 		if object.Animated then replaceSprite("_a") end
 		if object.Broken then replaceSprite("_broken") end
 		if object.Icon then replaceSprite("_ns") end
-		replaceSprite("_h")
+		if object.Icon then replaceSprite("_h") end
 		if object.Submerged then replaceSprite("_w") end
 		if object.SubmergedBroken then replaceSprite("_w_broken") end
 		
