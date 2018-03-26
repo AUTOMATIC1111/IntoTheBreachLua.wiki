@@ -3,24 +3,24 @@ This is a proposed addition to mod loader that lets mod developer override movem
 ```lua
 local originalGetTargetArea = Move.GetTargetArea
 function Move:GetTargetArea(point)
-    local moveSkill = _G[Pawn:GetType()].MoveSkill
+	local moveSkill = _G[Pawn:GetType()].MoveSkill
 	
 	if moveSkill ~= nil and moveSkill.GetTargetArea ~= nil then
 		return moveSkill:GetTargetArea(point)
-    end
+	end
 
-    return originalGetTargetArea(self, point)
+	return originalGetTargetArea(self, point)
 end
 
 local originalGetSkillEffect = Move.GetSkillEffect
 function Move:GetSkillEffect(p1, p2)
-    local moveSkill = _G[Pawn:GetType()].MoveSkill
+	local moveSkill = _G[Pawn:GetType()].MoveSkill
 
-    if moveSkill ~= nil and moveSkill.GetSkillEffect ~= nil then
+	if moveSkill ~= nil and moveSkill.GetSkillEffect ~= nil then
 		return moveSkill:GetSkillEffect(p1, p2)
-    end
-    
-    return originalGetSkillEffect(self, p1, p2)
+	end
+	
+	return originalGetSkillEffect(self, p1, p2)
 end
 ```
 
